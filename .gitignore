@@ -1,8 +1,10 @@
- data/
+data/
 *.csv
-.env
+*.env
+*.parquet
+*.env
 __pycache__/
 .venv/
 .env
-*.logs
-*.parquet
+logs/
+.DS_Store
